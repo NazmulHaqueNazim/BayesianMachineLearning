@@ -50,6 +50,4 @@ Linux / macOS: `python3 -m venv .venv && .venv/bin/pip install -r requirements.t
 To add a model: write a base class (`fit`, `predict_out`) and a Bayesian class (`chain`, `eval_draw`), then add one `Spec` to `registry.py`. It then appears on every page,
 in the report, the manual and the self-check.
 
-## Developer and seal
 
-BML is developed by Dr. Nazmul Haque. The name is part of a signed record (`bml/credit.json`) that also lists a fingerprint of every program file. If the name or any program file is changed, BML refuses to start. After a legitimate change the developer seals the program again with his private key, which is not in this folder.
