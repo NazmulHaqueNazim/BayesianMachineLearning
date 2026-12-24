@@ -1,0 +1,3 @@
+pyreadstat>=1.2
+pyarrow>=14
+xlrd>=2.0
